@@ -27,12 +27,12 @@ services:
     depends_on:
       - postgres
     env_file:
-      - .env   # ✅ AWS + others
+      - .env   
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/Uploader?sslmode=disable
       SPRING_DATASOURCE_USERNAME: postgres
       SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD}
-      PORT: ${PORT}   # ✅ dynamic
+      PORT: ${PORT}   
 
 volumes:
   pgdata:
